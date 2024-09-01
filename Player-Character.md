@@ -1,0 +1,1 @@
+This page will go over how customization of the main player character will function
